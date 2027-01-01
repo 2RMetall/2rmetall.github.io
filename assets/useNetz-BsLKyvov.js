@@ -1,0 +1,1 @@
+import{r as n}from"./vendor-react-jVxj3WHj.js";import{B as o,C as e}from"./index-BYb1uOMa.js";function a(){const t=n.useSyncExternalStore(o,e,e);return t.fehlt>0||!!t.wieder}const c="Noch nicht vollständig geladen.";export{c as N,a as u};
