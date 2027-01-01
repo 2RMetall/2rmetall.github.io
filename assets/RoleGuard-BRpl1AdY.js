@@ -1,0 +1,1 @@
+import{u as o,j as r}from"./index-Ze00aA5_.js";const s={Admin:4,Projektleiter:3,Montageleiter:2,Buero:2,Monteur:1};function m({roles:n,minRole:u,children:i,fallback:e=null}){const{user:t}=o();return t?u&&s[t.role]<s[u]?r.jsx(r.Fragment,{children:e}):n&&!n.includes(t.role)?r.jsx(r.Fragment,{children:e}):r.jsx(r.Fragment,{children:i}):r.jsx(r.Fragment,{children:e})}export{m as R};
