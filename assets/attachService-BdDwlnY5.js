@@ -1,0 +1,1 @@
+import{b_ as o,b$ as a}from"./index-09ZhqDDu.js";function s(e,r){return e.ordnerId?{store:"files",itemId:e.ordnerId}:{store:"site",path:`${r}/${e.id}`}}async function d(e,r,t){return o(e,`${r}/${a(t)}`)}export{s as a,d as e};
