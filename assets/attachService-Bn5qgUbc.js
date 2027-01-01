@@ -1,0 +1,1 @@
+import{c0 as o,c1 as a}from"./index-DsRBH93e.js";function s(e,r){return e.ordnerId?{store:"files",itemId:e.ordnerId}:{store:"site",path:`${r}/${e.id}`}}async function d(e,r,t){return o(e,`${r}/${a(t)}`)}export{s as a,d as e};
